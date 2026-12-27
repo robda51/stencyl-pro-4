@@ -62,3 +62,4 @@ Adopt custom blocks from day one. Even on a tiny prototype, wrapping repeated lo
 Stencyl and Stencyl Pro 4 are trademarks of their respective owner. This page is an independent interview style write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:9560991ca7 -->
+
